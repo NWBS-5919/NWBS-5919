@@ -40,11 +40,7 @@ Computer Vision과 백엔드 개발에 관심이 많습니다.
 
 ---
 
-## 📊 GitHub Stats
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NWBS-5919&theme=tokyonight" />
-<img width="24%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NWBS-5919&theme=tokyonight" />
-<img width="24%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NWBS-5919&theme=tokyonight" />
+## 📊 Contributions
 
 <img src="https://ghchart.rshah.org/4C9AFF/NWBS-5919" width="100%" />
 
