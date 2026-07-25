@@ -59,6 +59,13 @@ Computer Vision과 백엔드 개발에 관심이 많습니다.
 
 ---
 
+## 📖 Education
+
+- **경희대학교 산업경영공학과** (2023.03 ~ )
+- **관양고등학교** (2020 ~ 2022)
+
+---
+
 ## 📊 Contributions
 
 <img src="https://ghchart.rshah.org/4C9AFF/NWBS-5919" width="100%" />
