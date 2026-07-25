@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Yonghwan%20Choi&fontSize=50&animation=fadeIn&fontAlignY=35&desc=Data%20·%20AI%20·%20Backend&descAlignY=55" />
+<img src="assets/header.svg" width="100%" alt="Yonghwan Choi" />
 
-### 데이터로 문제를 정의하고, 코드로 해결합니다
+### 춤추는 랩틸리언은 오늘도 춤을 춥니다
 
 경희대학교 재학 중이며, KHUDA에서 데이터/AI를 공부하고 있습니다.<br/>
 Computer Vision과 백엔드 개발에 관심이 많습니다.
@@ -65,4 +65,4 @@ Computer Vision과 백엔드 개발에 관심이 많습니다.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1f,50:2a0f3d,100:2fd48f&height=100&section=footer" width="100%" />
