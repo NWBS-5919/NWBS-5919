@@ -40,6 +40,14 @@ Computer Vision과 백엔드 개발에 관심이 많습니다.
 
 ---
 
+## 🏅 Awards & Competitions
+
+| 연도 | 대회 | 주제 | 수상 | 기관 |
+| --- | --- | --- | --- | --- |
+| 2023 | 창원 빅데이터 공모전 | Graph 기반 농수산물류 플랫폼 | **대상 (1위)** | 창원시 |
+
+---
+
 ## 📊 Contributions
 
 <img src="https://ghchart.rshah.org/4C9AFF/NWBS-5919" width="100%" />
