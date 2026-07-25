@@ -48,6 +48,17 @@ Computer Vision과 백엔드 개발에 관심이 많습니다.
 
 ---
 
+## 🙌 Leadership & Community Activities
+
+### 👾 KHUDA (경희대학교 데이터/인공지능 동아리)
+
+| 기수 | 연도 | 역할 | 활동 내용 |
+| --- | --- | --- | --- |
+| 10기 | 2026 | OB | KHUDA 10th OB |
+| 9기 | 2026 | YB | Computer Vision 트랙 수강 |
+
+---
+
 ## 📊 Contributions
 
 <img src="https://ghchart.rshah.org/4C9AFF/NWBS-5919" width="100%" />
