@@ -34,6 +34,7 @@ Computer Vision과 백엔드 개발에 관심이 많습니다.
 
 | 활동 | 역할 | 내용 |
 | --- | --- | --- |
+| **KHUDA 10기** | OB | 경희대 데이터/AI 학회 정규 세션 |
 | **KHUDA 9기** | YB | 경희대 데이터/AI 학회 정규 세션 |
 | **KHUDA CV Track** | 2팀 | Computer Vision 프로젝트 |
 | **Backend Study** | 스터디 | 백엔드 기초 및 서버 개발 학습 |
