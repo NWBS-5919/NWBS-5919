@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Yonghwan Choi" />
+<img src="assets/header.svg?v=2" width="100%" alt="Yonghwan Choi" />
 
 ### 춤추는 랩틸리언은 오늘도 춤을 춥니다
 
