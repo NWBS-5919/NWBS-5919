@@ -1,4 +1,4 @@
-<img src="assets/header.svg?v=2" width="100%" alt="Yonghwan Choi" />
+<img src="assets/header.png" width="100%" alt="밝은 사무실에서 흰 맨투맨을 입은 벌꿀오소리가 노트북으로 코딩하는 그림" />
 
 ### 벌꿀오소리는 오늘도 작업중
 
