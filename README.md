@@ -2,11 +2,11 @@
 
 ### 벌꿀오소리는 오늘도 작업중
 
-경희대학교 산업경영공학과에 다니고 있고, 빅데이터 학회 KHUDA에서 CV·LLM 트랙과 팀 프로젝트를 하고 있습니다.<br/>
-직접 해 보며 배웁니다. 해커톤에 혼자 나가 최우수상을 받았고, 요즘은 **LLM 에이전트를 실제로 매일 쓰는 도구로 만드는 일**에 빠져 있습니다.
+**최용환 (Yonghwan Choi)** · 경희대학교 산업경영공학과 · 2004년생
 
-<a href="https://nwbs-5919.github.io"><img src="https://img.shields.io/badge/Portfolio-0a0f1f?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/%EC%9A%A9%ED%99%98-%EC%B5%9C-791b0141b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+🌐 Portfolio: [nwbs-5919.github.io](https://nwbs-5919.github.io)<br/>
+💼 LinkedIn: [linkedin.com/in/용환-최-791b0141b](https://www.linkedin.com/in/%EC%9A%A9%ED%99%98-%EC%B5%9C-791b0141b/)
+
 <a href="mailto:notwindbutsunlight@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white"/></a>
 
 ---
